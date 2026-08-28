@@ -1,0 +1,8 @@
+1
+/var/lib/postgresql/data
+1787943343
+5432
+/var/run/postgresql
+*
+    19800         5
+ready   
